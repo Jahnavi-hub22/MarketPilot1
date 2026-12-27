@@ -1,0 +1,1 @@
+"""MarketPilot Pydantic schemas."""
